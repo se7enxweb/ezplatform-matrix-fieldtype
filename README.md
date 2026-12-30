@@ -4,6 +4,8 @@ Repository dedicated to Matrix Field Type for [Ibexa DXP](https://www.ibexa.co/p
 Open Source.
 
 ## COPYRIGHT
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
 Copyright (C) 1999-2021 Ibexa AS (formerly eZ Systems AS). All rights reserved.
 
 ## LICENSE
